@@ -19,6 +19,13 @@
 
 ---
 
+## 界面预览
+
+![LlamaDock 管理台](docs/screenshots/dashboard.png)
+
+> 本机实机截图：RTX 5060 Laptop 8GB · Ryzen 9 7845HX · 2026-11-28。
+> 此时引擎处于「尚未加载模型」状态，所以吞吐为 0、显存只占 1.8 GB。
+
 ## 1. 快速开始
 
 ```powershell
